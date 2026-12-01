@@ -1,0 +1,6 @@
+Package: backend-api
+Version: 1.0
+Architecture: amd64
+Maintainer: Lab
+Depends: systemd
+Description: Go API for reading users from PostgreSQL

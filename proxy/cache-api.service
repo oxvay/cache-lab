@@ -1,0 +1,10 @@
+[Unit]
+Description=Flask cache proxy
+
+[Service]
+DynamicUser=yes
+EnvironmentFile=/etc/cache-api.env
+ExecStart=/usr/bin/python3 /usr/libexec/cache-api.py
+
+[Install]
+WantedBy=multi-user.target

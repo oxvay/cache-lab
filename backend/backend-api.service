@@ -1,0 +1,10 @@
+[Unit]
+Description=Backend API
+
+[Service]
+DynamicUser=yes
+EnvironmentFile=/etc/backend-api.env
+ExecStart=/usr/bin/backend-api
+
+[Install]
+WantedBy=multi-user.target

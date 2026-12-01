@@ -1,0 +1,23 @@
+Backend:
+sudo ufw allow 22/tcp
+sudo ufw allow from 192.168.8.134 to any port 8080 proto tcp
+sudo ufw allow out to 192.168.8.135 port 5432 proto tcp
+sudo ufw default deny incoming
+sudo ufw default deny outgoing
+sudo ufw --force enable
+
+PostgreSQL:
+sudo ufw allow 22/tcp
+sudo ufw allow from 192.168.8.136 to any port 5432 proto tcp
+sudo ufw default deny incoming
+sudo ufw --force enable
+
+Redis:
+sudo ufw allow 22/tcp
+sudo ufw allow from 192.168.8.134 to any port 6379 proto tcp
+sudo ufw default deny incoming
+sudo ufw --force enable
+
+Proxy:
+sudo firewall-cmd --permanent --add-port=5000/tcp
+sudo firewall-cmd --add-port=5000/tcp
